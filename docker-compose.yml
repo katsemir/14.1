@@ -1,0 +1,29 @@
+services:
+  openhab:
+    image: openhab/openhab:4.3.4
+    container_name: openhab-edge-gateway
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+      - "8443:8443"
+    environment:
+      USER_ID: "1000"
+      GROUP_ID: "1000"
+      EXTRA_JAVA_OPTS: "-Duser.timezone=Europe/Kyiv"
+      OPENHAB_HTTP_PORT: "8080"
+      OPENHAB_HTTPS_PORT: "8443"
+    volumes:
+      - ./conf:/openhab/conf
+      - ./userdata:/openhab/userdata
+      - ./addons:/openhab/addons
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: local-mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log

@@ -1,0 +1,13 @@
+Strategies {
+  everyMinute : "0 * * * * ?"
+  everyHour   : "0 0 * * * ?"
+  everyDay    : "0 0 0 * * ?"
+  restoreOnStartup : "0 0 0 1 1 ? 2099"
+}
+
+Items {
+  gSystem*  : strategy = everyMinute, restoreOnStartup
+  gSensors* : strategy = everyMinute, restoreOnStartup
+  gActuators* : strategy = everyMinute, restoreOnStartup
+  gService* : strategy = everyHour, restoreOnStartup
+}

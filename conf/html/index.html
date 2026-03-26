@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edge Gateway Local Dashboard</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 16px; }
+    .card { background: #1e293b; border-radius: 16px; padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+    .muted { color: #94a3b8; font-size: 14px; }
+    .value { font-size: 30px; margin-top: 8px; font-weight: 700; }
+    .pill { display: inline-block; padding: 6px 10px; border-radius: 999px; background: #334155; margin-top: 6px; }
+    a { color: #7dd3fc; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Smart Home Edge Gateway</h1>
+    <p class="muted">Локальний dashboard без CDN та зовнішніх залежностей.</p>
+    <div class="grid">
+      <div class="card"><div class="muted">Режим</div><div class="value">EDGE_ONLY</div><div class="pill">Offline-first</div></div>
+      <div class="card"><div class="muted">Automation</div><div class="value">Local Rules</div><div class="pill">No cloud API</div></div>
+      <div class="card"><div class="muted">Storage</div><div class="value">rrd4j + MapDB</div><div class="pill">Restore on startup</div></div>
+      <div class="card"><div class="muted">UI</div><div class="value">Responsive</div><div class="pill">Works in LAN</div></div>
+    </div>
+    <p style="margin-top:20px">Основне керування доступне через sitemap: <a href="/basicui/app?sitemap=edge_gateway">openHAB Basic UI</a></p>
+  </div>
+</body>
+</html>

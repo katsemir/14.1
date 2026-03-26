@@ -1,0 +1,30 @@
+Group gSystem "Стан edge-шлюзу"
+Group gSensors "Локальні датчики"
+Group gActuators "Локальні виконавчі пристрої"
+Group gService "Сервісні елементи"
+
+String Gateway_Mode "Режим шлюзу [%s]" <network> (gSystem)
+String Gateway_LastDecision "Останнє рішення [%s]" <text> (gSystem)
+Switch Internet_Reachable "Інтернет доступний" <network> (gSystem)
+Switch Local_Storage_Healthy "Локальне сховище доступне" <database> (gSystem)
+DateTime Last_Backup_Time "Останній backup [%1$td.%1$tm.%1$tY %1$tH:%1$tM]" <time> (gSystem)
+
+Number CPU_Load "CPU [%.1f %%]" <chart> (gSystem)
+Number Memory_Usage "RAM [%.0f MB]" <chart> (gSystem)
+Number MQTT_Roundtrip "MQTT latency [%.0f ms]" <chart> (gSystem)
+
+Switch Motion_Hallway "Рух у коридорі" <motion> (gSensors)
+Number Temperature_LivingRoom "Температура у вітальні [%.1f °C]" <temperature> (gSensors)
+Number Humidity_LivingRoom "Вологість [%.0f %%]" <humidity> (gSensors)
+Number Illumination_Hallway "Освітленість [%.0f lx]" <sun> (gSensors)
+Switch Door_Contact "Двері відчинені" <door> (gSensors)
+
+Switch Light_Hallway "Світло в коридорі" <light> (gActuators)
+Switch Ventilation "Вентиляція" <fan> (gActuators)
+Switch Alarm_Buzzer "Локальна сирена" <alarm> (gActuators)
+Dimmer Night_Light_Level "Нічне підсвічування [%d %%]" <light> (gActuators)
+
+Switch Offline_Mode "Offline mode" <switch> (gService)
+Switch Recovery_Sync_Requested "Потрібна синхронізація після online" <settings> (gService)
+String Node_Health "Стан вузла [%s]" <status> (gService)
+String Local_Event_Log "Журнал подій [%s]" <text> (gService)

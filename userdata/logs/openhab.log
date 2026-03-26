@@ -1,0 +1,18 @@
+2026-03-26 23:21:32.185 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 4.3.4 (Release Build)
+2026-03-26 23:21:32.260 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Locale set to 'uk'.
+2026-03-26 23:21:33.412 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'things' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-26 23:21:33.413 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'rules' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-26 23:21:33.414 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'edge_gateway.items'
+2026-03-26 23:21:33.535 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'rrd4j.persist'
+2026-03-26 23:21:33.552 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'mapdb.persist'
+2026-03-26 23:21:33.623 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'edge_gateway.sitemap'
+2026-03-26 23:21:34.103 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-03-26 23:21:34.259 [WARN ] [transform.FileTransformationProvider] - Could not list files in '/openhab/conf/transform', transformation configurations might be missing: /openhab/conf/transform
+2026-03-26 23:21:42.382 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2026-03-26 23:21:42.409 [INFO ] [ort.loader.AbstractScriptFileWatcher] - (Re-)Loading script '/openhab/conf/automation/js/edge_gateway.js'
+2026-03-26 23:21:43.339 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Edge bootstrap and telemetry refresh
+2026-03-26 23:21:43.372 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Autonomous light control without cloud
+2026-03-26 23:21:43.376 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Ventilation edge control
+2026-03-26 23:21:43.379 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Offline alarm when storage degraded and door opens
+2026-03-26 23:21:43.381 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Connectivity transition strategy
+2026-03-26 23:21:43.383 [INFO ] [.openhab.automation.openhab-js.rules] - Adding rule: Local backup scheduler

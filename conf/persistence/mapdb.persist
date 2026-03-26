@@ -1,0 +1,7 @@
+Strategies {
+  restoreOnStartup : "0 0 0 1 1 ? 2099"
+}
+
+Items {
+  Gateway_Mode, Gateway_LastDecision, Offline_Mode, Recovery_Sync_Requested, Node_Health, Local_Event_Log, Last_Backup_Time : strategy = restoreOnStartup
+}

@@ -1,0 +1,35 @@
+sitemap edge_gateway label="Smart Home Edge Gateway"
+{
+    Frame label="Стан edge processing" {
+        Text item=Gateway_Mode
+        Text item=Gateway_LastDecision
+        Switch item=Offline_Mode mappings=[ON="Так", OFF="Ні"]
+        Switch item=Internet_Reachable mappings=[ON="Так", OFF="Ні"]
+        Text item=Node_Health
+        Text item=Last_Backup_Time
+    }
+
+    Frame label="Локальна телеметрія" {
+        Text item=CPU_Load
+        Text item=Memory_Usage
+        Text item=MQTT_Roundtrip
+        Text item=Temperature_LivingRoom
+        Text item=Humidity_LivingRoom
+        Text item=Illumination_Hallway
+    }
+
+    Frame label="Керування локальними пристроями" {
+        Switch item=Motion_Hallway
+        Switch item=Door_Contact
+        Switch item=Light_Hallway
+        Switch item=Ventilation
+        Switch item=Alarm_Buzzer
+        Default item=Night_Light_Level
+    }
+
+    Frame label="Offline strategy" {
+        Switch item=Local_Storage_Healthy mappings=[ON="Сховище OK", OFF="Проблема"]
+        Switch item=Recovery_Sync_Requested mappings=[ON="Потрібно", OFF="Ні"]
+        Text item=Local_Event_Log
+    }
+}

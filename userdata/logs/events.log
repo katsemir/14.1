@@ -1,0 +1,15 @@
+2026-03-26 23:21:47.445 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Gateway_Mode' changed from NULL to EDGE_ONLY
+2026-03-26 23:21:47.446 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Gateway_LastDecision' changed from NULL to SYSTEM_BOOT
+2026-03-26 23:21:47.446 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Node_Health' changed from NULL to OK
+2026-03-26 23:21:47.467 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Last_Backup_Time' changed from NULL to 2026-03-26T22:21:47.455+0200
+2026-03-26 23:21:47.470 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'CPU_Load' changed from 22.6 to 23.8
+2026-03-26 23:21:47.470 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Memory_Usage' changed from 679.0 to 710
+2026-03-26 23:21:47.471 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Temperature_LivingRoom' changed from 24.0 to 22.5
+2026-03-26 23:21:47.472 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Humidity_LivingRoom' changed from 57.0 to 60
+2026-03-26 23:21:47.472 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Illumination_Hallway' changed from 62.0 to 65.0
+2026-03-26 23:21:47.473 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Gateway_Mode' changed from EDGE_ONLY to LOCAL_ONLINE_RECOVERY
+2026-03-26 23:21:47.474 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Ventilation' received command ON
+2026-03-26 23:21:47.475 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Gateway_LastDecision' changed from SYSTEM_BOOT to VENTILATION_ON_LOCAL_THRESHOLD
+2026-03-26 23:21:47.476 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Ventilation' changed from OFF to ON
+2026-03-26 23:21:47.477 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Local_Event_Log' changed from NULL to VENTILATION_ON_LOCAL_THRESHOLD @ 23:21:47
+2026-03-26 23:21:47.477 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'Ventilation' received command ON
